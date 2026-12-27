@@ -2,3 +2,7 @@
 __pycache__
 .venv
 .DS_Store
+*.egg-info/
+
+# Unredacted demo recording
+eb08409d7afd2b5c7867ed8c4dc53e07.gif

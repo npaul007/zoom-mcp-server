@@ -1,7 +1,7 @@
 [project]
 name = "app"
 version = "0.1.0"
-description = "Add your description here"
+description = "Proof-of-concept MCP server for managing Zoom Rooms in plain English with Claude"
 readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
